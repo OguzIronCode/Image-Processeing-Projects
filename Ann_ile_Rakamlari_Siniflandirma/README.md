@@ -2,7 +2,7 @@
 
 Bu proje, MNIST veri seti kullanılarak el yazısı rakamların (0-9) yapay sinir ağları (ANN) ile sınıflandırılmasını gerçekleştirmektedir. Proje, görüntü işleme teknikleri ve derin öğrenme yöntemlerini birleştirerek yüksek doğrulukta rakam tanıma sistemi oluşturmayı amaçlamaktadır.
 
-## 📋 İçindekiler
+##  İçindekiler
 
 - [Proje Hakkında](#proje-hakkında)
 - [Özellikler](#özellikler)
@@ -14,14 +14,14 @@ Bu proje, MNIST veri seti kullanılarak el yazısı rakamların (0-9) yapay sini
 - [Görüntü İşleme Aşamaları](#görüntü-işleme-aşamaları)
 - [Sonuçlar](#sonuçlar)
 
-## 🎯 Proje Hakkında
+## Proje Hakkında
 
 Bu proje, BTK Görüntü İşleme eğitimi kapsamında geliştirilmiş olup, klasik makine öğrenmesi ve görüntü işleme tekniklerini kullanarak MNIST veri setindeki el yazısı rakamları sınıflandırmaktadır.
 
 ### Temel Amaç
 Yapay Sinir Ağları (ANN) kullanarak 28x28 piksel boyutundaki siyah-beyaz rakam görüntülerini yüksek doğrulukla tanımlamak ve sınıflandırmak.
 
-## ✨ Özellikler
+##  Özellikler
 
 - **Gelişmiş Görüntü İşleme**: Histogram eşitleme, Gaussian bulanıklaştırma ve Canny kenar tespiti
 - **Derin Öğrenme Modeli**: Çok katmanlı yapay sinir ağı mimarisi
@@ -41,7 +41,7 @@ Yapay Sinir Ağları (ANN) kullanarak 28x28 piksel boyutundaki siyah-beyaz rakam
 ### Python Versiyonu
 - Python 3.x (önerilen: 3.8+)
 
-## 📦 Kurulum
+##  Kurulum
 
 ### 1. Depoyu Klonlayın veya İndirin
 
@@ -82,7 +82,7 @@ matplotlib==3.9.4
 keras==3.10.0
 ```
 
-## 🚀 Kullanım
+##  Kullanım
 
 Projeyi çalıştırmak için:
 
@@ -98,7 +98,7 @@ python ann.py
 4. **Test Sonuçları**: Final test kaybı ve doğruluk oranı
 5. **Performans Grafikleri**: Eğitim ve doğrulama kayıp/doğruluk grafikleri
 
-## 📊 Veri Seti
+##  Veri Seti
 
 ### MNIST Veri Seti
 
@@ -197,7 +197,7 @@ features = img_edges.flatten() / 255.0
 - **Normalizasyon**: 0-255 aralığından 0-1 aralığına dönüştürme
 - **Fayda**: Sinir ağı eğitimini hızlandırır ve stabilize eder
 
-## 📈 Sonuçlar
+##  Sonuçlar
 
 ### Beklenen Performans
 
@@ -227,7 +227,7 @@ Program çalıştırıldığında iki ana grafik üretilir:
 Test loss: 0.0823, Test accuracy: 0.9756
 ```
 
-## 🔍 Kod Yapısı
+##  Kod Yapısı
 
 ### Ana Fonksiyonlar
 
@@ -246,7 +246,7 @@ Tek bir görüntüye tüm ön işleme adımlarını uygular.
 3. Canny kenar tespiti
 4. Düzleştirme ve normalizasyon
 
-## 🎓 Öğrenme Kaynakları
+##  Öğrenme Kaynakları
 
 Bu proje aşağıdaki konuları öğrenmek isteyenler için idealdir:
 
@@ -257,28 +257,18 @@ Bu proje aşağıdaki konuları öğrenmek isteyenler için idealdir:
 - Overfitting önleme teknikleri (Dropout)
 - Veri ön işleme ve normalizasyon
 
-## 🤝 Katkıda Bulunma
 
-Bu proje eğitim amaçlı geliştirilmiştir. İyileştirme önerileri ve katkılar memnuniyetle karşılanır.
-
-## 📝 Notlar
+## Notlar
 
 - Model her çalıştırmada yeniden eğitilir (model kaydedilmemektedir)
 - Daha iyi sonuçlar için epoch sayısı artırılabilir
 - GPU kullanımı eğitim süresini önemli ölçüde azaltır
 - Farklı görüntü işleme parametreleri denenerek sonuçlar iyileştirilebilir
 
-## 🐛 Bilinen Sorunlar
 
-- `plt.tight_layout` satırında parantez eksikliği (satır 84)
-  - Düzeltme: `plt.tight_layout()` olmalı
 
 ## 📧 İletişim
 
 Sorularınız veya geri bildirimleriniz için lütfen iletişime geçin.
 
----
-
-**Geliştirici**: BTK Görüntü İşleme Eğitimi Projesi  
-**Tarih**: 2026  
-**Lisans**: Eğitim Amaçlı
+oguzzh4nn@gmail.com
